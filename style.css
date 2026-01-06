@@ -1,0 +1,237 @@
+:root {
+  --dark:#161718;
+  --red:#971c1e;
+}
+
+* {
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body {
+  font-family:Inter,sans-serif;
+  background:var(--dark);
+  color:#fff;
+}
+
+h1,h2,h3 {
+  font-family:Merriweather,serif;
+}
+
+.section {
+  padding:100px 0;
+}
+
+.section.alt {
+  background:#1c1d1e;
+}
+
+.container {
+  max-width:1200px;
+}
+
+.narrow {
+  max-width:720px;
+}
+
+.navbar {
+  background:rgba(22,23,24,.8)!important;
+  backdrop-filter:blur(8px);
+}
+
+.logo {
+  font-weight:700;
+  letter-spacing:2px;
+}
+
+.nav-link {
+  color:#fff!important;
+  margin-left:24px;
+  position:relative;
+}
+
+.nav-link.active::after {
+  content:"";
+  position:absolute;
+  bottom:-6px;
+  left:0;
+  width:100%;
+  height:2px;
+  background:var(--red);
+}
+
+.hero {
+  height:100vh;
+  position:relative;
+}
+
+.hero video {
+  width:100%;
+  height:100%;
+  object-fit:cover;
+}
+
+.hero-overlay {
+  position:absolute;
+  inset:0;
+  background:linear-gradient(135deg,var(--red),rgba(0,0,0,.85));
+}
+
+.hero-content {
+  position:absolute;
+  bottom:15%;
+  left:8%;
+  display:flex;
+  gap:28px;
+  z-index:2;
+}
+
+.hero-logo {
+  width:110px;
+}
+
+.news-info {
+  position:relative;
+  border-radius:12px;
+  overflow:hidden;
+}
+
+.news-info img {
+  width:100%;
+  height:100%;
+  object-fit:cover;
+}
+
+.news-info-overlay {
+  position:absolute;
+  inset:0;
+  padding:32px;
+  display:flex;
+  flex-direction:column;
+  justify-content:flex-end;
+  background:linear-gradient(180deg,rgba(0,0,0,.2),rgba(0,0,0,.85));
+}
+
+.title-news {
+  background:var(--red);
+  padding:6px 14px;
+  border-radius:20px;
+  font-size:.75rem;
+  margin-bottom:12px;
+}
+
+.news-list-card {
+  background:rgba(22,23,24,.6);
+  backdrop-filter:blur(12px);
+  padding:24px;
+  border-left:3px solid var(--red);
+  border-radius:12px;
+}
+
+.news-item {
+  margin-bottom:20px;
+}
+
+.news-item:last-child {
+  margin-bottom:0;
+}
+
+.timeline {
+  border-left:2px solid var(--red);
+  padding-left:30px;
+}
+
+.timeline-item {
+  margin-bottom:30px;
+}
+
+.timeline-item span {
+  color:var(--red);
+  font-weight:600;
+}
+
+.fakultas-card {
+  background:var(--dark);
+  transition:.5s;
+}
+
+.fakultas-card:hover {
+  transform:translateY(-8px);
+}
+
+.fakultas-image {
+  height:240px;
+  overflow:hidden;
+}
+
+.fakultas-image img {
+  width:100%;
+  height:100%;
+  object-fit:cover;
+}
+
+.fakultas-content {
+  padding:24px;
+  border-left:3px solid var(--red);
+}
+
+.pendaftaran-panel {
+  background:rgba(22,23,24,.65);
+  backdrop-filter:blur(14px);
+  padding:40px;
+  border-top:3px solid var(--red);
+  border-radius:14px;
+}
+
+.pendaftaran-input {
+  background:transparent!important;
+  border:1px solid rgba(255,255,255,.3);
+  color:#fff!important;
+}
+
+#pendaftaran ::placeholder {
+  color: gray;
+}
+
+#pendaftaran option {
+  color: white;
+  background-color: var(--dark);
+}
+
+#pendaftaran button {
+  color: white;
+}
+
+#pendaftaran button:hover {
+  color: var(--red);
+}
+
+.animation {
+  opacity:0;
+  transform:translateY(60px);
+  transition:1.2s ease;
+}
+
+.animation.active {
+  opacity:1;
+  transform:none;
+}
+
+.footer {
+  text-align:center;
+  padding:40px;
+  opacity:.6;
+}
+
+@media (max-width:768px) {
+  .hero-content {
+    flex-direction:column;
+    left:5%;
+    right:5%;
+  }
+
+  .hero-logo {
+    width:80px;
+  }
+}
